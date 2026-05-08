@@ -1,0 +1,100 @@
+A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0075-sort-colors) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0303-range-sum-query-immutable](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0303-range-sum-query-immutable) |
+| [0349-intersection-of-two-arrays](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0349-intersection-of-two-arrays) |
+## Hash Table
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0349-intersection-of-two-arrays) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0349-intersection-of-two-arrays) |
+| [0876-middle-of-the-linked-list](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0876-middle-of-the-linked-list) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0069-sqrtx) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0349-intersection-of-two-arrays) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0075-sort-colors) |
+| [0349-intersection-of-two-arrays](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0349-intersection-of-two-arrays) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0303-range-sum-query-immutable) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0125-valid-palindrome) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0011-container-with-most-water) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0876-middle-of-the-linked-list) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0069-sqrtx) |
+## Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0098-validate-binary-search-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0543-diameter-of-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0543-diameter-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0098-validate-binary-search-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0543-diameter-of-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0543-diameter-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0098-validate-binary-search-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0199-binary-tree-right-side-view](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0543-diameter-of-binary-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0543-diameter-of-binary-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0098-validate-binary-search-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/07Vanshikajindal/Bajaj-Training/tree/master/0230-kth-smallest-element-in-a-bst) |
+<!---LeetCode Topics End--># bajatrainig
